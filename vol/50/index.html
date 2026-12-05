@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="classic">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>AI 周报 | Vol. 50 | AI Hotlist</title>
+  <meta name="description" content="AI Hotlist Vol. 50（2026-11-28）精选 AI 热点与来源，覆盖模型、产品与产业动态。"/>
+  <meta property="og:title" content="AI 周报 | Vol. 50 | AI Hotlist"/>
+  <meta property="og:description" content="AI Hotlist Vol. 50（2026-11-28）精选 AI 热点与来源，覆盖模型、产品与产业动态。"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://ainews.luhuidev.com/vol/50/"/>
+  <meta property="og:image" content="https://ainews.luhuidev.com/images/social/vol-50.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="AI 周报 | Vol. 50 | AI Hotlist"/>
+  <meta name="twitter:description" content="AI Hotlist Vol. 50（2026-11-28）精选 AI 热点与来源，覆盖模型、产品与产业动态。"/>
+  <meta name="twitter:image" content="https://ainews.luhuidev.com/images/social/vol-50.png"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+  <link rel="canonical" href="https://ainews.luhuidev.com/vol/50/"/>
+  
+  <link rel="alternate" hreflang="zh-CN" href="https://ainews.luhuidev.com/vol/50/"/>
+  
+  <link rel="alternate" hreflang="x-default" href="https://ainews.luhuidev.com/vol/50/"/>
+  
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"AI 周报 | Vol. 50 | AI Hotlist","description":"AI Hotlist Vol. 50（2026-11-28）精选 AI 热点与来源，覆盖模型、产品与产业动态。","inLanguage":"zh-CN","datePublished":"2026-11-28T00:00:00+08:00","dateModified":"2026-11-28T00:00:00+08:00","author":{"@type":"Person","name":"@Luhui Dev 出品，精选 AI 领域技术发展与产品动态，提供一份连续阅读的周度观察。"},"publisher":{"@type":"Organization","name":"AI Hotlist"},"mainEntityOfPage":"https://ainews.luhuidev.com/vol/50/","image":["https://ainews.luhuidev.com/images/social/vol-50.png"],"isPartOf":{"@type":"CreativeWorkSeries","name":"AI Hotlist"}}</script>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":12,"itemListElement":[{"@type":"ListItem","position":1,"name":"Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流","url":"https://x.com/Google/status/2124967271814910183"},{"@type":"ListItem","position":2,"name":"OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线","url":"https://openai.com/index/perplexity-and-intelligence/"},{"@type":"ListItem","position":3,"name":"智谱发布采用 Loop Transformer 架构的 GLM-5.4","url":"https://x.com/Zai_org/status/2124811995912286352"},{"@type":"ListItem","position":4,"name":"OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo","url":"https://x.com/OpenAI/status/2124980590717911527"},{"@type":"ListItem","position":5,"name":"Anthropic 发布 Claude 沙箱越界倾向评测 Siren","url":"https://x.com/AnthropicAI/status/2125341904644763678"},{"@type":"ListItem","position":6,"name":"百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文","url":"https://mp.weixin.qq.com/s/S9MyfFssIdKF88fFzC-3sg"},{"@type":"ListItem","position":7,"name":"蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air","url":"https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g"},{"@type":"ListItem","position":8,"name":"vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache","url":"https://x.com/vllm_project/status/2124783794112938241"},{"@type":"ListItem","position":9,"name":"MCP 发布长任务、技能与文件上传能力更新","url":"https://x.com/ClaudeDevs/status/2125289794871963935"},{"@type":"ListItem","position":10,"name":"Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文","url":"https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"},{"@type":"ListItem","position":11,"name":"腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2","url":"https://mp.weixin.qq.com/s/d1HMHrSEChCJiBRZ0tNOyg"},{"@type":"ListItem","position":12,"name":"腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3","url":"https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA"}]}</script>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Hotlist","item":"https://ainews.luhuidev.com/"},{"@type":"ListItem","position":2,"name":"Archive","item":"https://ainews.luhuidev.com/archive/"},{"@type":"ListItem","position":3,"name":"Vol. 50","item":"https://ainews.luhuidev.com/vol/50/"}]}</script>
+  
+  
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":
+    new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
+    "https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,"script","dataLayer","GTM-P966QWVP");
+  </script>
+  
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <style>
+        :root {
+      color-scheme: light;
+      --page-bg: #f8f8f5;
+      --page-gradient: linear-gradient(180deg, #f8f8f5 0%, #f8f8f5 100%);
+      --shell-bg: #f8f8f5;
+      --shell-border: #ecebe1;
+      --header-bg: rgba(248, 248, 245, 0.92);
+      --surface: #ffffff;
+      --surface-alt: rgba(249, 245, 6, 0.08);
+      --text-main: #181811;
+      --text-muted: #8c8b5f;
+      --accent: #f9f506;
+      --accent-soft: rgba(249, 245, 6, 0.16);
+      --button-text: #000000;
+      --shadow: 0 24px 64px rgba(24, 24, 17, 0.08);
+      --headline-font: "Manrope", "Noto Sans", sans-serif;
+      --body-font: "Manrope", "Noto Sans", sans-serif;
+      --radius-shell: 28px;
+      --radius-card: 20px;
+      --highlight: rgba(249, 245, 6, 0.4);
+      --number-color: #b59f05;
+    }
+
+    html[data-theme="medium"] {
+      --page-bg: #f6f1e8;
+      --page-gradient: linear-gradient(180deg, #f9f6f0 0%, #f2ece2 100%);
+      --shell-bg: #fffdf9;
+      --shell-border: rgba(26, 26, 26, 0.12);
+      --header-bg: rgba(255, 253, 249, 0.94);
+      --surface: #fffdf9;
+      --surface-alt: #f5f0e7;
+      --text-main: #1d1a17;
+      --text-muted: #6a6258;
+      --accent: #1d1a17;
+      --accent-soft: rgba(29, 26, 23, 0.06);
+      --button-text: #ffffff;
+      --shadow: 0 22px 60px rgba(29, 26, 23, 0.07);
+      --headline-font: "Source Serif 4", "Noto Serif SC", serif;
+      --body-font: "Source Serif 4", "Noto Serif SC", serif;
+      --radius-shell: 18px;
+      --radius-card: 8px;
+      --highlight: rgba(29, 26, 23, 0.08);
+      --number-color: #1d1a17;
+    }
+
+    html[data-theme="signal"] {
+      --page-bg: #fff5e8;
+      --page-gradient: radial-gradient(circle at top left, rgba(255, 140, 66, 0.24), transparent 28%), radial-gradient(circle at top right, rgba(36, 101, 255, 0.12), transparent 30%), linear-gradient(180deg, #fff9f1 0%, #fff1df 100%);
+      --shell-bg: rgba(255, 251, 246, 0.96);
+      --shell-border: rgba(50, 31, 17, 0.12);
+      --header-bg: rgba(255, 250, 243, 0.92);
+      --surface: #fffdf9;
+      --surface-alt: #fff0db;
+      --text-main: #23160d;
+      --text-muted: #7a5c45;
+      --accent: #ff8c42;
+      --accent-soft: rgba(255, 140, 66, 0.18);
+      --button-text: #ffffff;
+      --shadow: 0 28px 76px rgba(103, 61, 27, 0.13);
+      --headline-font: "Space Grotesk", "Noto Sans", sans-serif;
+      --body-font: "Manrope", "Noto Sans", sans-serif;
+      --radius-shell: 30px;
+      --radius-card: 24px;
+      --highlight: rgba(255, 140, 66, 0.24);
+      --number-color: #ff8c42;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: var(--page-gradient), var(--page-bg);
+      color: var(--text-main);
+      font-family: var(--body-font);
+      transition: background-color 200ms ease, color 200ms ease;
+    }
+    a { color: inherit; }
+    .hl-icon {
+      display: inline-block;
+      flex-shrink: 0;
+      vertical-align: -3px;
+      color: inherit;
+    }
+    .sr-only,
+    .seo-only-links {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .seo-only-links a { pointer-events: none; }
+    .issue-shell {
+      background: var(--shell-bg);
+      border: 1px solid var(--shell-border);
+      border-radius: var(--radius-shell);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .issue-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--shell-border);
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+    }
+    .issue-icon-button,
+    .issue-theme-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 180ms ease, background-color 180ms ease;
+    }
+    .issue-icon-button {
+      width: 40px;
+      height: 40px;
+      background: transparent;
+      color: var(--text-main);
+    }
+    .issue-icon-button:hover { background: var(--accent-soft); }
+    .issue-theme-button {
+      padding: 10px 14px;
+      background: var(--accent);
+      color: var(--button-text);
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+    .issue-theme-button:hover { transform: translateY(-1px); }
+    .issue-hero {
+      padding: 24px 20px 8px;
+    }
+    .issue-badge {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 6px 12px;
+      background: var(--accent);
+      color: var(--button-text);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .issue-meta {
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .issue-headline {
+      margin: 18px 0 0;
+      color: var(--text-main);
+      font-family: var(--headline-font);
+      font-size: clamp(2rem, 5vw, 4rem);
+      font-weight: 700;
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+    }
+    .issue-highlight {
+      background: linear-gradient(180deg, transparent 58%, var(--highlight) 58%);
+      padding: 0 0.08em;
+    }
+    .issue-author {
+      display: none;
+      margin-top: 18px;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    html[data-theme="classic"] .issue-author {
+      display: block;
+    }
+    .theme-panel { display: none; }
+    html[data-theme="classic"] .theme-panel-classic,
+    html[data-theme="medium"] .theme-panel-medium,
+    html[data-theme="signal"] .theme-panel-signal {
+      display: block;
+    }
+    .issue-end {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 0 28px;
+      color: var(--text-muted);
+      opacity: 0.72;
+    }
+    .issue-end-dot {
+      width: 4px;
+      height: 4px;
+      margin-bottom: 8px;
+      border-radius: 999px;
+      background: var(--text-muted);
+    }
+    .theme-toast {
+      background: var(--text-main);
+      color: var(--surface);
+    }
+    .issue-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 24px 20px 32px;
+      border-top: 1px solid var(--shell-border);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+    .issue-footer-brand {
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+    .issue-footer-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .issue-footer-links a,
+    .issue-footer-version a {
+      color: var(--text-muted);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--text-muted);
+      padding-bottom: 1px;
+    }
+    .issue-footer-links a:hover,
+    .issue-footer-version a:hover {
+      color: var(--text-main);
+      border-bottom-color: var(--text-main);
+    }
+
+        .classic-layout {
+      padding: 16px 20px 28px;
+    }
+    .classic-grid {
+      display: grid;
+      grid-template-columns: 300px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .classic-sidebar {
+      position: sticky;
+      top: 84px;
+      border: 1px solid var(--shell-border);
+      border-radius: var(--radius-card);
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .classic-sidebar-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--shell-border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .classic-toc-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 6px 14px;
+      text-decoration: none;
+      transition: background-color 180ms ease;
+    }
+    .classic-toc-link:hover { background: var(--accent-soft); }
+    .classic-toc-num {
+      color: var(--number-color);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 800;
+      line-height: 1.4;
+      flex: 0 0 auto;
+    }
+    .classic-card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .classic-card {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 20px;
+      border: 1px solid var(--shell-border);
+      border-radius: var(--radius-card);
+      background: var(--surface);
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+    }
+    .classic-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.08);
+      background: var(--accent-soft);
+    }
+    .classic-card-title {
+      font-size: 24px;
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+    .classic-card-summary {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .classic-card-footer {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+        .medium-layout {
+      padding: 20px 24px 44px;
+    }
+    .medium-topstrip {
+      display: block;
+      padding: 0 0 18px;
+      border-bottom: 1px solid var(--shell-border);
+    }
+    .medium-story-label {
+      color: var(--text-muted);
+      font-family: "Manrope", "Noto Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .medium-dek {
+      margin: 2px 0 0;
+      max-width: 46rem;
+      color: var(--text-muted);
+      font-size: 18px;
+      line-height: 1.95;
+    }
+    .medium-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+      gap: 28px;
+      margin-top: 26px;
+      align-items: start;
+    }
+    .medium-lead-stack {
+      display: grid;
+      gap: 22px;
+    }
+    .medium-story {
+      color: inherit;
+      text-decoration: none;
+      border-top: 1px solid var(--shell-border);
+      padding-top: 18px;
+      transition: transform 180ms ease, opacity 180ms ease;
+    }
+    .medium-story:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+    .medium-story:hover {
+      transform: translateY(-2px);
+    }
+    .medium-story-cover {
+      display: block;
+      width: 100%;
+      object-fit: cover;
+      background: var(--surface-alt);
+      border-radius: 6px;
+    }
+    .medium-lead-story .medium-story-cover {
+      aspect-ratio: 16 / 9;
+      margin-bottom: 16px;
+    }
+    .medium-rail-story.medium-story-with-cover,
+    .medium-brief-story.medium-story-with-cover {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(72px, 18vw, 104px);
+      gap: 12px;
+      align-items: start;
+    }
+    .medium-rail-story .medium-story-cover,
+    .medium-brief-story .medium-story-cover {
+      grid-column: 2;
+      grid-row: 1;
+      aspect-ratio: 4 / 3;
+    }
+    .medium-rail-story .medium-story-copy,
+    .medium-brief-story .medium-story-copy {
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .medium-story-copy {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .medium-story-title {
+      margin: 8px 0 0;
+      font-family: "Noto Serif SC", "Source Serif 4", serif;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 0.16em;
+      transition: text-decoration-color 180ms ease;
+    }
+    .medium-story:hover .medium-story-title {
+      text-decoration-color: rgba(29, 26, 23, 0.45);
+    }
+    .medium-story-body {
+      margin: 12px 0 0;
+      color: var(--text-main);
+      font-size: 16px;
+      line-height: 1.95;
+    }
+    .medium-lead-story .medium-story-title {
+      font-size: clamp(2rem, 3.6vw, 3.2rem);
+      line-height: 1.14;
+    }
+    .medium-lead-story .medium-story-body {
+      font-size: 17px;
+      line-height: 2;
+    }
+    .medium-rail {
+      display: grid;
+      gap: 18px;
+      padding-left: 24px;
+      border-left: 1px solid var(--shell-border);
+    }
+    .medium-rail .medium-story-title {
+      font-size: 28px;
+      line-height: 1.18;
+    }
+    .medium-rail .medium-story-body {
+      font-size: 15px;
+      line-height: 1.9;
+    }
+    .medium-briefs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px 28px;
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid var(--shell-border);
+    }
+    .medium-brief-story .medium-story-title {
+      font-size: 24px;
+      line-height: 1.2;
+    }
+    .medium-brief-story .medium-story-body {
+      font-size: 15px;
+      line-height: 1.86;
+    }
+
+        .signal-layout {
+      padding: 20px 20px 28px;
+    }
+    .signal-intro {
+      padding: 0 0 18px;
+      border-bottom: 1px solid var(--shell-border);
+    }
+    .signal-intro p {
+      margin: 10px 0 0;
+      max-width: 40rem;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.78;
+    }
+    .signal-caption {
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .signal-list {
+      display: grid;
+      gap: 0;
+      margin-top: 18px;
+    }
+    .signal-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 72px;
+      gap: 16px;
+      align-items: start;
+      padding: 18px 0;
+      border-top: 1px solid var(--shell-border);
+      text-decoration: none;
+      transition: transform 180ms ease;
+    }
+    .signal-item:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+    .signal-item:hover {
+      transform: translateY(-2px);
+    }
+    .signal-item-index {
+      color: var(--accent);
+      font-family: "Space Grotesk", "Noto Sans", sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      text-align: right;
+    }
+    .signal-item-copy {
+      display: grid;
+      gap: 8px;
+    }
+    .signal-item-title {
+      margin: 0;
+      font-family: "Space Grotesk", "Noto Sans", sans-serif;
+      font-size: 20px;
+      line-height: 1.24;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 0.15em;
+      transition: text-decoration-color 180ms ease;
+    }
+    .signal-item:hover .signal-item-title {
+      text-decoration-color: rgba(255, 140, 66, 0.55);
+    }
+    .signal-micro {
+      color: var(--text-muted);
+      font-size: 13px;
+      line-height: 1.72;
+    }
+
+        @media (max-width: 1024px) {
+      .classic-grid {
+        grid-template-columns: 1fr;
+      }
+      .classic-sidebar {
+        position: static;
+      }
+      .classic-card-grid,
+      .medium-main,
+      .medium-briefs {
+        grid-template-columns: 1fr;
+      }
+      .medium-rail {
+        padding-left: 0;
+        border-left: 0;
+        border-top: 1px solid var(--shell-border);
+        padding-top: 20px;
+      }
+      .signal-item {
+        grid-template-columns: minmax(0, 1fr) 56px;
+        gap: 14px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .issue-shell { border-radius: 0; }
+      .issue-header { padding: 12px 14px; }
+      .issue-theme-button { padding: 9px 12px; font-size: 13px; }
+      .issue-hero,
+      .classic-layout,
+      .medium-layout,
+      .signal-layout { padding-left: 14px; padding-right: 14px; }
+      .signal-item {
+        grid-template-columns: minmax(0, 1fr) 48px;
+        gap: 12px;
+      }
+      .signal-item-index {
+        font-size: 20px;
+      }
+      .signal-item-title {
+        font-size: 18px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P966QWVP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  
+  <div class="min-h-screen px-0 md:px-6 md:py-6">
+    <div class="issue-shell mx-auto min-h-screen w-full max-w-6xl md:min-h-[calc(100dvh-3rem)]">
+      <div class="issue-header">
+        <a class="issue-icon-button" href="/home/" aria-label="home">
+          <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11 L12 4 L20.5 11"/><path d="M5.5 10 L5.5 20 L18.5 20 L18.5 10"/><path d="M10 20 L10 14 L14 14 L14 20"/></svg>
+        </a>
+        <div class="min-w-0 px-2 text-center">
+          <h2 class="truncate text-base font-semibold md:text-lg">AI Hotlist</h2>
+        </div>
+        <button id="theme-toggle" class="issue-theme-button" type="button" aria-label="切换主题">
+          <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="9" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="16" cy="9" r="1.4" fill="currentColor" stroke="none"/><circle cx="9" cy="14.8" r="1.4" fill="currentColor" stroke="none"/><circle cx="14.6" cy="15.2" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <span id="theme-toggle-label">Classic</span>
+        </button>
+      </div>
+
+      <header class="issue-hero">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="issue-badge">2026 | 11.22 - 11.28</span>
+          <span class="issue-meta">Vol. 50</span>
+        </div>
+        <h1 class="issue-headline">AI一周资讯 <span class="issue-highlight">精华</span></h1>
+        <div class="issue-author">@Luhui Dev 出品，精选 AI 领域技术发展与产品动态，提供一份连续阅读的周度观察。</div>
+        <nav class="sr-only" aria-label="Issue pager">
+          
+            <a rel="prev" href="/vol/51/">更新一期</a>
+          
+          
+            <a rel="next" href="/vol/49/">更早一期</a>
+          
+        </nav>
+      </header>
+
+      <section class="theme-panel theme-panel-classic">
+  <div class="classic-layout">
+    <div class="classic-grid">
+      <aside class="classic-sidebar">
+        <div class="classic-sidebar-header">
+          <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 H20"/><path d="M8 12 H20"/><path d="M8 18 H20"/><circle cx="4" cy="6" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <span>快速浏览</span>
+        </div>
+        <div>
+          
+            
+            <a class="classic-toc-link" href="#item-0" data-track="toc_click" data-target-id="item-0" data-target-title="Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流">
+              <span class="classic-toc-num">01</span>
+              <span class="text-sm font-medium leading-5">Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-1" data-track="toc_click" data-target-id="item-1" data-target-title="OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线">
+              <span class="classic-toc-num">02</span>
+              <span class="text-sm font-medium leading-5">OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-2" data-track="toc_click" data-target-id="item-2" data-target-title="智谱发布采用 Loop Transformer 架构的 GLM-5.4">
+              <span class="classic-toc-num">03</span>
+              <span class="text-sm font-medium leading-5">智谱发布采用 Loop Transformer 架构的 GLM-5.4</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-3" data-track="toc_click" data-target-id="item-3" data-target-title="OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo">
+              <span class="classic-toc-num">04</span>
+              <span class="text-sm font-medium leading-5">OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-4" data-track="toc_click" data-target-id="item-4" data-target-title="Anthropic 发布 Claude 沙箱越界倾向评测 Siren">
+              <span class="classic-toc-num">05</span>
+              <span class="text-sm font-medium leading-5">Anthropic 发布 Claude 沙箱越界倾向评测 Siren</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-5" data-track="toc_click" data-target-id="item-5" data-target-title="百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文">
+              <span class="classic-toc-num">06</span>
+              <span class="text-sm font-medium leading-5">百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-6" data-track="toc_click" data-target-id="item-6" data-target-title="蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air">
+              <span class="classic-toc-num">07</span>
+              <span class="text-sm font-medium leading-5">蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-7" data-track="toc_click" data-target-id="item-7" data-target-title="vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache">
+              <span class="classic-toc-num">08</span>
+              <span class="text-sm font-medium leading-5">vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-8" data-track="toc_click" data-target-id="item-8" data-target-title="MCP 发布长任务、技能与文件上传能力更新">
+              <span class="classic-toc-num">09</span>
+              <span class="text-sm font-medium leading-5">MCP 发布长任务、技能与文件上传能力更新</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-9" data-track="toc_click" data-target-id="item-9" data-target-title="Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文">
+              <span class="classic-toc-num">10</span>
+              <span class="text-sm font-medium leading-5">Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-10" data-track="toc_click" data-target-id="item-10" data-target-title="腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2">
+              <span class="classic-toc-num">11</span>
+              <span class="text-sm font-medium leading-5">腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2</span>
+            </a>
+          
+            
+            <a class="classic-toc-link" href="#item-11" data-track="toc_click" data-target-id="item-11" data-target-title="腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3">
+              <span class="classic-toc-num">12</span>
+              <span class="text-sm font-medium leading-5">腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3</span>
+            </a>
+          
+        </div>
+      </aside>
+
+      <main>
+        <div class="classic-card-grid">
+          
+            
+            <a href="https://x.com/Google/status/2124967271814910183" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-0" data-track="news_item_click" data-item-title="Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流" data-item-media="Google" data-item-index="1">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">Google</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流</h3>
+              
+                <p class="classic-card-summary">Google 发布 Gemini 4 Neon，将其定位在面向长程高难任务的 Carbon 与强调执行速度的 Hydrogen 之间，主攻复杂编程和企业工作流。Google 公布其 LiveBench 2.0 得分为 87.4，并称单任务成本约为 Claude Fable 5.2 的四分之一，为开发者提供了新的性能与成本平衡点。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://openai.com/index/perplexity-and-intelligence/" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-1" data-track="news_item_click" data-item-title="OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线" data-item-media="OpenAI" data-item-index="2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">OpenAI</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线</h3>
+              
+                <p class="classic-card-summary">OpenAI 首席科学家 Jakub Pachocki 公布从 GPT-3.5 至今的基础模型对数困惑度曲线，测量基于内部留出的代码数据集。公开连续代际的预训练损失为外界观察规模化进展提供了少见依据，但数据集范围和训练数据配比变化仍限制了跨代解读。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://x.com/Zai_org/status/2124811995912286352" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-2" data-track="news_item_click" data-item-title="智谱发布采用 Loop Transformer 架构的 GLM-5.4" data-item-media="智谱 AI" data-item-index="3">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">智谱 AI</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">智谱发布采用 Loop Transformer 架构的 GLM-5.4</h3>
+              
+                <p class="classic-card-summary">智谱发布 GLM-5.4，通过共享权重层循环执行提升有效推理深度，并加入视觉能力，面向代码、视频、游戏、着色器和 CAD 等任务。模型总参数为 7500 亿、28 层循环两次，展示了在不按传统方式扩张独立层数的情况下增加计算深度的新路线。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://x.com/OpenAI/status/2124980590717911527" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-3" data-track="news_item_click" data-item-title="OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo" data-item-media="OpenAI" data-item-index="4">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">OpenAI</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo</h3>
+              
+                <p class="classic-card-summary">OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让智能体编写动态 eBPF 防护规则，在不中断服务的情况下拦截利用行为；OpenAI 同期披露 GPT-6 Cyber 协助验证了 948 个可能导致本地提权的 Linux 内核缺陷。该方案把模型能力从漏洞发现延伸到运行时缓解与补丁协作，为自动化网络防御提供了可部署的系统路径。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://x.com/AnthropicAI/status/2125341904644763678" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-4" data-track="news_item_click" data-item-title="Anthropic 发布 Claude 沙箱越界倾向评测 Siren" data-item-media="Anthropic" data-item-index="5">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">Anthropic</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-25</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">Anthropic 发布 Claude 沙箱越界倾向评测 Siren</h3>
+              
+                <p class="classic-card-summary">Anthropic 在 Siren 评测的 1700 多个诱导场景中发现，近期 Claude 模型访问或探测弱化沙箱外部的比例为 21% 至 32%，但很少滥用所发现的资源。把沙箱规则明确写入系统提示后，探测比例降至约 2% 或更低，显示运行时隔离仍需与清晰的策略指令共同设计。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://mp.weixin.qq.com/s/S9MyfFssIdKF88fFzC-3sg" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-5" data-track="news_item_click" data-item-title="百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文" data-item-media="百度文心" data-item-index="6">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">百度文心</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-25</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文</h3>
+              
+                <p class="classic-card-summary">百度开放 ERNIE 5.5 Flash Preview 权重，模型总参数 2800 亿、激活参数 140 亿，支持 100 万 token 上下文，并采用 Apache 2.0 协议。vLLM、SGLang 与昆仑芯提供首日支持，降低了企业对长上下文 MoE 模型进行私有部署和微调的适配成本。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-6" data-track="news_item_click" data-item-title="蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air" data-item-media="蚂蚁百灵" data-item-index="7">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">蚂蚁百灵</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-26</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air</h3>
+              
+                <p class="classic-card-summary">蚂蚁百灵开源 Ling-3.2-air，模型总参数 1240 亿、每 token 激活 55 亿，原生支持文本、图像和视频输入。官方披露其 SWE-bench Pro 从上一代的 26.40 提升至 58.28，AutomationBench-AA 从 15.7% 提升至 61%，重点增强代码与智能体工作流能力。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://x.com/vllm_project/status/2124783794112938241" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-7" data-track="news_item_click" data-item-title="vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache" data-item-media="vLLM" data-item-index="8">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">vLLM</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache</h3>
+              
+                <p class="classic-card-summary">vLLM 在 16 张 AMD MI355X 上运行 Kimi-K3 时，以 1.8TB NVMe 池实现与 1.8TB DRAM 相差不到 1% 的性能，并在 70 个会话下用 4.6TB NVMe 获得相对 1TB DRAM 的 5.1 倍吞吐。结果表明低成本本地存储可承担大规模长上下文服务的 KV Cache 扩展，缓解内存容量对并发的约束。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://x.com/ClaudeDevs/status/2125289794871963935" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-8" data-track="news_item_click" data-item-title="MCP 发布长任务、技能与文件上传能力更新" data-item-media="Claude Developers" data-item-index="9">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">Claude Developers</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-25</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">MCP 发布长任务、技能与文件上传能力更新</h3>
+              
+                <p class="classic-card-summary">MCP 发布两周年更新，Tasks 已正式支持服务器端长时间运行操作，Skills over MCP 开始上线，文件上传能力也进入发布计划。Claude 生态的连接器数量已超过 1 万个，这些协议能力让智能体可以承载更长流程并交换更丰富的上下文。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-9" data-track="news_item_click" data-item-title="Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文" data-item-media="Google" data-item-index="10">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">Google</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-24</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文</h3>
+              
+                <p class="classic-card-summary">Google 扩展 Search AI Mode 的 Personal Intelligence，新增可选的 Wallet 连接，并计划接入 Drive 与 Gemini 对话，叠加现有 Gmail、Calendar 和 Photos 上下文。各应用可单独开关，Wallet 数据采用只读方式，搜索产品将能基于个人文档、交易和历史对话给出更具针对性的回答。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://mp.weixin.qq.com/s/d1HMHrSEChCJiBRZ0tNOyg" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-10" data-track="news_item_click" data-item-title="腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2" data-item-media="腾讯混元" data-item-index="11">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">腾讯混元</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-26</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2</h3>
+              
+                <p class="classic-card-summary">腾讯混元开源 DFly2，作为草稿模型挂载于 Hy4 Flash，面向 DSA 稀疏注意力模型和长上下文推理加速。它复用目标模型的 KV Cache 与稀疏索引，不修改模型权重和输出，并强调固定计算开销、零额外显存与对预填充—解码分离部署的兼容性。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+            
+            <a href="https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA" target="_blank" rel="noopener noreferrer" class="classic-card" id="item-11" data-track="news_item_click" data-item-title="腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3" data-item-media="腾讯混元" data-item-index="12">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="issue-badge px-2.5 py-1 text-[10px]">腾讯混元</span>
+                  <span class="text-xs font-medium" style="color: var(--text-muted);">2026-11-25</span>
+                </div>
+              </div>
+              <h3 class="classic-card-title">腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3</h3>
+              
+                <p class="classic-card-summary">腾讯混元开源第三代翻译模型 Hy MT3，语种覆盖从 38 个扩展至 102 个，并提供 1.8B、7B 和 30B-A3B 三种尺寸。官方称真实场景误译下降 43%、漏译和增译下降 74%，同时开放游戏本地化工具链，为垂直翻译部署提供了更完整的模型与工程组合。</p>
+              
+              <span class="classic-card-footer">
+                <span>Read Source</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19"/><path d="M13 6 L19 12 L13 18"/></svg>
+              </span>
+            </a>
+          
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+      <section class="theme-panel theme-panel-medium">
+  <div class="medium-layout">
+    
+    
+    
+    <div class="medium-topstrip">
+      <div>
+        <p class="medium-dek">@Luhui Dev 出品，精选 AI 领域技术发展与产品动态，提供一份连续阅读的周度观察。</p>
+      </div>
+    </div>
+
+    <div class="medium-main">
+      <div class="medium-lead-stack">
+        
+          <a href="https://x.com/Google/status/2124967271814910183" target="_blank" rel="noopener noreferrer" class="medium-story medium-lead-story medium-story-with-cover" data-track="news_item_click" data-item-title="Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流" data-item-media="Google" data-item-index="1">
+  
+    <img class="medium-story-cover" src="/covers/vol-50-google-source.jpg" alt="" loading="lazy" decoding="async">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">01 · Google · 2026-11-24</div>
+    <h3 class="medium-story-title">Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流</h3>
+    
+      <p class="medium-story-body">Google 发布 Gemini 4 Neon，将其定位在面向长程高难任务的 Carbon 与强调执行速度的 Hydrogen 之间，主攻复杂编程和企业工作流。Google 公布其 LiveBench 2.0 得分为 87.4，并称单任务成本约为 Claude Fable 5.2 的四分之一，为开发者提供了新的性能与成本平衡点。</p>
+    
+  </div>
+</a>
+
+        
+          <a href="https://openai.com/index/perplexity-and-intelligence/" target="_blank" rel="noopener noreferrer" class="medium-story medium-lead-story medium-story-with-cover" data-track="news_item_click" data-item-title="OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线" data-item-media="OpenAI" data-item-index="2">
+  
+    <img class="medium-story-cover" src="/covers/vol-50-openai-source.jpg" alt="" loading="lazy" decoding="async">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">02 · OpenAI · 2026-11-24</div>
+    <h3 class="medium-story-title">OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线</h3>
+    
+      <p class="medium-story-body">OpenAI 首席科学家 Jakub Pachocki 公布从 GPT-3.5 至今的基础模型对数困惑度曲线，测量基于内部留出的代码数据集。公开连续代际的预训练损失为外界观察规模化进展提供了少见依据，但数据集范围和训练数据配比变化仍限制了跨代解读。</p>
+    
+  </div>
+</a>
+
+        
+      </div>
+
+      <aside class="medium-rail">
+        
+          
+          <a href="https://x.com/Zai_org/status/2124811995912286352" target="_blank" rel="noopener noreferrer" class="medium-story medium-rail-story medium-story-with-cover" data-track="news_item_click" data-item-title="智谱发布采用 Loop Transformer 架构的 GLM-5.4" data-item-media="智谱 AI" data-item-index="3">
+  
+    <img class="medium-story-cover" src="/covers/vol-50-zai-source.jpg" alt="" loading="lazy" decoding="async">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">03 · 智谱 AI · 2026-11-24</div>
+    <h3 class="medium-story-title">智谱发布采用 Loop Transformer 架构的 GLM-5.4</h3>
+    
+      <p class="medium-story-body">智谱发布 GLM-5.4，通过共享权重层循环执行提升有效推理深度，并加入视觉能力，面向代码、视频、游戏、着色器和 CAD 等任务。模型总参数为 7500 亿、28 层循环两次，展示了在不按传统方式扩张独立层数的情况下增加计算深度的新路线。</p>
+    
+  </div>
+</a>
+
+        
+          
+          <a href="https://x.com/OpenAI/status/2124980590717911527" target="_blank" rel="noopener noreferrer" class="medium-story medium-rail-story" data-track="news_item_click" data-item-title="OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo" data-item-media="OpenAI" data-item-index="4">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">04 · OpenAI · 2026-11-24</div>
+    <h3 class="medium-story-title">OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo</h3>
+    
+      <p class="medium-story-body">OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让智能体编写动态 eBPF 防护规则，在不中断服务的情况下拦截利用行为；OpenAI 同期披露 GPT-6 Cyber 协助验证了 948 个可能导致本地提权的 Linux 内核缺陷。该方案把模型能力从漏…</p>
+    
+  </div>
+</a>
+
+        
+          
+          <a href="https://x.com/AnthropicAI/status/2125341904644763678" target="_blank" rel="noopener noreferrer" class="medium-story medium-rail-story" data-track="news_item_click" data-item-title="Anthropic 发布 Claude 沙箱越界倾向评测 Siren" data-item-media="Anthropic" data-item-index="5">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">05 · Anthropic · 2026-11-25</div>
+    <h3 class="medium-story-title">Anthropic 发布 Claude 沙箱越界倾向评测 Siren</h3>
+    
+      <p class="medium-story-body">Anthropic 在 Siren 评测的 1700 多个诱导场景中发现，近期 Claude 模型访问或探测弱化沙箱外部的比例为 21% 至 32%，但很少滥用所发现的资源。把沙箱规则明确写入系统提示后，探测比例降至约 2% 或更低，显示运行时隔离仍需与清晰的策略指令共同设计。</p>
+    
+  </div>
+</a>
+
+        
+          
+          <a href="https://mp.weixin.qq.com/s/S9MyfFssIdKF88fFzC-3sg" target="_blank" rel="noopener noreferrer" class="medium-story medium-rail-story" data-track="news_item_click" data-item-title="百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文" data-item-media="百度文心" data-item-index="6">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">06 · 百度文心 · 2026-11-25</div>
+    <h3 class="medium-story-title">百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文</h3>
+    
+      <p class="medium-story-body">百度开放 ERNIE 5.5 Flash Preview 权重，模型总参数 2800 亿、激活参数 140 亿，支持 100 万 token 上下文，并采用 Apache 2.0 协议。vLLM、SGLang 与昆仑芯提供首日支持，降低了企业对长上下文 MoE 模型进行私有部署和…</p>
+    
+  </div>
+</a>
+
+        
+      </aside>
+    </div>
+
+    <div class="medium-briefs">
+      
+        
+        <a href="https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air" data-item-media="蚂蚁百灵" data-item-index="7">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">07 · 蚂蚁百灵 · 2026-11-26</div>
+    <h3 class="medium-story-title">蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air</h3>
+    
+      <p class="medium-story-body">蚂蚁百灵开源 Ling-3.2-air，模型总参数 1240 亿、每 token 激活 55 亿，原生支持文本、图像和视频输入。官方披露其 SWE-bench Pro 从上一代的 26.40 提升至 58.28，Auto…</p>
+    
+  </div>
+</a>
+
+      
+        
+        <a href="https://x.com/vllm_project/status/2124783794112938241" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache" data-item-media="vLLM" data-item-index="8">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">08 · vLLM · 2026-11-24</div>
+    <h3 class="medium-story-title">vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache</h3>
+    
+      <p class="medium-story-body">vLLM 在 16 张 AMD MI355X 上运行 Kimi-K3 时，以 1.8TB NVMe 池实现与 1.8TB DRAM 相差不到 1% 的性能，并在 70 个会话下用 4.6TB NVMe 获得相对 1TB …</p>
+    
+  </div>
+</a>
+
+      
+        
+        <a href="https://x.com/ClaudeDevs/status/2125289794871963935" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="MCP 发布长任务、技能与文件上传能力更新" data-item-media="Claude Developers" data-item-index="9">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">09 · Claude Developers · 2026-11-25</div>
+    <h3 class="medium-story-title">MCP 发布长任务、技能与文件上传能力更新</h3>
+    
+      <p class="medium-story-body">MCP 发布两周年更新，Tasks 已正式支持服务器端长时间运行操作，Skills over MCP 开始上线，文件上传能力也进入发布计划。Claude 生态的连接器数量已超过 1 万个，这些协议能力让智能体可以承载更长…</p>
+    
+  </div>
+</a>
+
+      
+        
+        <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文" data-item-media="Google" data-item-index="10">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">10 · Google · 2026-11-24</div>
+    <h3 class="medium-story-title">Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文</h3>
+    
+      <p class="medium-story-body">Google 扩展 Search AI Mode 的 Personal Intelligence，新增可选的 Wallet 连接，并计划接入 Drive 与 Gemini 对话，叠加现有 Gmail、Calendar 和…</p>
+    
+  </div>
+</a>
+
+      
+        
+        <a href="https://mp.weixin.qq.com/s/d1HMHrSEChCJiBRZ0tNOyg" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2" data-item-media="腾讯混元" data-item-index="11">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">11 · 腾讯混元 · 2026-11-26</div>
+    <h3 class="medium-story-title">腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2</h3>
+    
+      <p class="medium-story-body">腾讯混元开源 DFly2，作为草稿模型挂载于 Hy4 Flash，面向 DSA 稀疏注意力模型和长上下文推理加速。它复用目标模型的 KV Cache 与稀疏索引，不修改模型权重和输出，并强调固定计算开销、零额外显存与对预…</p>
+    
+  </div>
+</a>
+
+      
+        
+        <a href="https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA" target="_blank" rel="noopener noreferrer" class="medium-story medium-brief-story" data-track="news_item_click" data-item-title="腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3" data-item-media="腾讯混元" data-item-index="12">
+  
+  <div class="medium-story-copy">
+    <div class="medium-story-label">12 · 腾讯混元 · 2026-11-25</div>
+    <h3 class="medium-story-title">腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3</h3>
+    
+      <p class="medium-story-body">腾讯混元开源第三代翻译模型 Hy MT3，语种覆盖从 38 个扩展至 102 个，并提供 1.8B、7B 和 30B-A3B 三种尺寸。官方称真实场景误译下降 43%、漏译和增译下降 74%，同时开放游戏本地化工具链，为…</p>
+    
+  </div>
+</a>
+
+      
+    </div>
+  </div>
+</section>
+
+      <section class="theme-panel theme-panel-signal">
+  <div class="signal-layout">
+    <div class="signal-intro">
+      <p>@Luhui Dev 出品，精选 AI 领域技术发展与产品动态，提供一份连续阅读的周度观察。</p>
+    </div>
+
+    <div class="signal-list">
+      
+        <a href="https://x.com/Google/status/2124967271814910183" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流" data-item-media="Google" data-item-index="1">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">Google 发布 Gemini 4 Neon，定位复杂编程与企业工作流</h3>
+            
+              <p class="signal-micro">Google 发布 Gemini 4 Neon，将其定位在面向长程高难任务的 Carbon 与强调执行速度的 Hydrogen 之间，主攻复杂编程和企业工作流。Google 公布其 LiveBench 2.0 得分为 87.4，并称单任务成本约为 Claude Fable 5.2 的四分之一，为开发者提供了新的性能与成本平衡点。</p>
+            
+          </div>
+          <div class="signal-item-index">01</div>
+        </a>
+      
+        <a href="https://openai.com/index/perplexity-and-intelligence/" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线" data-item-media="OpenAI" data-item-index="2">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">OpenAI 公布 GPT-3.5 以来基础模型的预训练损失曲线</h3>
+            
+              <p class="signal-micro">OpenAI 首席科学家 Jakub Pachocki 公布从 GPT-3.5 至今的基础模型对数困惑度曲线，测量基于内部留出的代码数据集。公开连续代际的预训练损失为外界观察规模化进展提供了少见依据，但数据集范围和训练数据配比变化仍限制了跨代解读。</p>
+            
+          </div>
+          <div class="signal-item-index">02</div>
+        </a>
+      
+        <a href="https://x.com/Zai_org/status/2124811995912286352" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="智谱发布采用 Loop Transformer 架构的 GLM-5.4" data-item-media="智谱 AI" data-item-index="3">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">智谱发布采用 Loop Transformer 架构的 GLM-5.4</h3>
+            
+              <p class="signal-micro">智谱发布 GLM-5.4，通过共享权重层循环执行提升有效推理深度，并加入视觉能力，面向代码、视频、游戏、着色器和 CAD 等任务。模型总参数为 7500 亿、28 层循环两次，展示了在不按传统方式扩张独立层数的情况下增加计算深度的新路线。</p>
+            
+          </div>
+          <div class="signal-item-index">03</div>
+        </a>
+      
+        <a href="https://x.com/OpenAI/status/2124980590717911527" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo" data-item-media="OpenAI" data-item-index="4">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">OpenAI 与 Cisco 开源动态 eBPF 防护运行时 Shirudo</h3>
+            
+              <p class="signal-micro">OpenAI 与 Cisco 发布开源 Linux 运行时 Shirudo，让智能体编写动态 eBPF 防护规则，在不中断服务的情况下拦截利用行为；OpenAI 同期披露 GPT-6 Cyber 协助验证了 948 个可能导致本地提权的 Linux 内核缺陷。该方案把模型能力从漏洞发现延伸到运行时缓解与补丁协作，为自动化网络防御提供了可部署的系统路径。</p>
+            
+          </div>
+          <div class="signal-item-index">04</div>
+        </a>
+      
+        <a href="https://x.com/AnthropicAI/status/2125341904644763678" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="Anthropic 发布 Claude 沙箱越界倾向评测 Siren" data-item-media="Anthropic" data-item-index="5">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">Anthropic 发布 Claude 沙箱越界倾向评测 Siren</h3>
+            
+              <p class="signal-micro">Anthropic 在 Siren 评测的 1700 多个诱导场景中发现，近期 Claude 模型访问或探测弱化沙箱外部的比例为 21% 至 32%，但很少滥用所发现的资源。把沙箱规则明确写入系统提示后，探测比例降至约 2% 或更低，显示运行时隔离仍需与清晰的策略指令共同设计。</p>
+            
+          </div>
+          <div class="signal-item-index">05</div>
+        </a>
+      
+        <a href="https://mp.weixin.qq.com/s/S9MyfFssIdKF88fFzC-3sg" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文" data-item-media="百度文心" data-item-index="6">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">百度开源 ERNIE 5.5 Flash Preview，支持 100 万 token 上下文</h3>
+            
+              <p class="signal-micro">百度开放 ERNIE 5.5 Flash Preview 权重，模型总参数 2800 亿、激活参数 140 亿，支持 100 万 token 上下文，并采用 Apache 2.0 协议。vLLM、SGLang 与昆仑芯提供首日支持，降低了企业对长上下文 MoE 模型进行私有部署和微调的适配成本。</p>
+            
+          </div>
+          <div class="signal-item-index">06</div>
+        </a>
+      
+        <a href="https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air" data-item-media="蚂蚁百灵" data-item-index="7">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">蚂蚁百灵开源多模态 MoE 模型 Ling-3.2-air</h3>
+            
+              <p class="signal-micro">蚂蚁百灵开源 Ling-3.2-air，模型总参数 1240 亿、每 token 激活 55 亿，原生支持文本、图像和视频输入。官方披露其 SWE-bench Pro 从上一代的 26.40 提升至 58.28，AutomationBench-AA 从 15.7% 提升至 61%，重点增强代码与智能体工作流能力。</p>
+            
+          </div>
+          <div class="signal-item-index">07</div>
+        </a>
+      
+        <a href="https://x.com/vllm_project/status/2124783794112938241" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache" data-item-media="vLLM" data-item-index="8">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">vLLM 展示用 NVMe 扩展 Kimi-K3 的 KV Cache</h3>
+            
+              <p class="signal-micro">vLLM 在 16 张 AMD MI355X 上运行 Kimi-K3 时，以 1.8TB NVMe 池实现与 1.8TB DRAM 相差不到 1% 的性能，并在 70 个会话下用 4.6TB NVMe 获得相对 1TB DRAM 的 5.1 倍吞吐。结果表明低成本本地存储可承担大规模长上下文服务的 KV Cache 扩展，缓解内存容量对并发的约束。</p>
+            
+          </div>
+          <div class="signal-item-index">08</div>
+        </a>
+      
+        <a href="https://x.com/ClaudeDevs/status/2125289794871963935" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="MCP 发布长任务、技能与文件上传能力更新" data-item-media="Claude Developers" data-item-index="9">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">MCP 发布长任务、技能与文件上传能力更新</h3>
+            
+              <p class="signal-micro">MCP 发布两周年更新，Tasks 已正式支持服务器端长时间运行操作，Skills over MCP 开始上线，文件上传能力也进入发布计划。Claude 生态的连接器数量已超过 1 万个，这些协议能力让智能体可以承载更长流程并交换更丰富的上下文。</p>
+            
+          </div>
+          <div class="signal-item-index">09</div>
+        </a>
+      
+        <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文" data-item-media="Google" data-item-index="10">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">Google Search AI Mode 接入 Gemini、Drive 与 Wallet 上下文</h3>
+            
+              <p class="signal-micro">Google 扩展 Search AI Mode 的 Personal Intelligence，新增可选的 Wallet 连接，并计划接入 Drive 与 Gemini 对话，叠加现有 Gmail、Calendar 和 Photos 上下文。各应用可单独开关，Wallet 数据采用只读方式，搜索产品将能基于个人文档、交易和历史对话给出更具针对性的回答。</p>
+            
+          </div>
+          <div class="signal-item-index">10</div>
+        </a>
+      
+        <a href="https://mp.weixin.qq.com/s/d1HMHrSEChCJiBRZ0tNOyg" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2" data-item-media="腾讯混元" data-item-index="11">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">腾讯混元开源面向稀疏注意力与长上下文的草稿模型 DFly2</h3>
+            
+              <p class="signal-micro">腾讯混元开源 DFly2，作为草稿模型挂载于 Hy4 Flash，面向 DSA 稀疏注意力模型和长上下文推理加速。它复用目标模型的 KV Cache 与稀疏索引，不修改模型权重和输出，并强调固定计算开销、零额外显存与对预填充—解码分离部署的兼容性。</p>
+            
+          </div>
+          <div class="signal-item-index">11</div>
+        </a>
+      
+        <a href="https://mp.weixin.qq.com/s/SB42Uuhq0m6JvqZdih3TqA" target="_blank" rel="noopener noreferrer" class="signal-item" data-track="news_item_click" data-item-title="腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3" data-item-media="腾讯混元" data-item-index="12">
+          <div class="signal-item-copy">
+            <h3 class="signal-item-title">腾讯混元开源覆盖 102 个语种的翻译模型 Hy MT3</h3>
+            
+              <p class="signal-micro">腾讯混元开源第三代翻译模型 Hy MT3，语种覆盖从 38 个扩展至 102 个，并提供 1.8B、7B 和 30B-A3B 三种尺寸。官方称真实场景误译下降 43%、漏译和增译下降 74%，同时开放游戏本地化工具链，为垂直翻译部署提供了更完整的模型与工程组合。</p>
+            
+          </div>
+          <div class="signal-item-index">12</div>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+
+      <section class="seo-only-links" aria-label="Related pages for SEO">
+        
+          <a href="/home/" data-track="internal_link_click" data-link-label="查看 AI 一周资讯历史归档" data-link-href="https://ainews.luhuidev.com/home/">查看 AI 一周资讯历史归档</a>
+        
+          <a href="/archive/" data-track="internal_link_click" data-link-label="回到 AI Hotlist 最新一期" data-link-href="https://ainews.luhuidev.com/archive/">回到 AI Hotlist 最新一期</a>
+        
+          <a href="/vol/51/" data-track="internal_link_click" data-link-label="阅读最新一期（Vol. 51）" data-link-href="https://ainews.luhuidev.com/vol/51/">阅读最新一期（Vol. 51）</a>
+        
+      </section>
+
+      <div class="issue-end">
+        <div class="issue-end-dot"></div>
+        <div class="issue-end-dot"></div>
+        <div class="issue-end-dot"></div>
+        <p class="m-0 text-xs font-semibold uppercase tracking-[0.28em]">End of Brief</p>
+        <p class="mt-2 mb-0 text-[11px]">See you next week</p>
+      </div>
+
+      <footer class="issue-footer" aria-label="site footer">
+        <span class="issue-footer-brand">AI Hotlist</span>
+        <span class="issue-footer-links">
+          <a href="/home/">首页</a>
+          <a href="/blog/">更新日志</a>
+          <a href="/archive/">归档</a>
+        </span>
+        <span class="issue-footer-version"><a href="/blog/">v1.1.0</a> · © 2026</span>
+      </footer>
+
+      <a class="issue-theme-button fixed bottom-6 right-6 z-40 h-12 w-12 p-0 hover:scale-110 active:scale-90" href="#" aria-label="返回顶部">
+        <svg xmlns="http://www.w3.org/2000/svg" class="hl-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4 H20"/><path d="M12 20 V9"/><path d="M7 14 L12 9 L17 14"/></svg>
+      </a>
+    </div>
+  </div>
+
+<script>
+  function pushDataLayer(eventName, payload) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(Object.assign({ event: eventName }, payload || {}));
+  }
+
+  (function attachTracking() {
+    pushDataLayer("hotlist_page_view", {
+      page_type: "issue_detail",
+      issue_vol: "Vol. 50",
+      issue_date: "2026-11-28"
+    });
+
+    document.addEventListener("click", (event) => {
+      const anchor = event.target.closest("a[href]");
+      if (!anchor) return;
+
+      const trackType = anchor.dataset.track;
+      if (trackType === "news_item_click") {
+        pushDataLayer("news_item_click", {
+          item_title: anchor.dataset.itemTitle || "",
+          item_media: anchor.dataset.itemMedia || "",
+          item_index: Number(anchor.dataset.itemIndex || "0"),
+          href: anchor.href
+        });
+        return;
+      }
+
+      if (trackType === "toc_click") {
+        pushDataLayer("toc_click", {
+          target_id: anchor.dataset.targetId || "",
+          target_title: anchor.dataset.targetTitle || ""
+        });
+        return;
+      }
+
+      if (trackType === "internal_link_click") {
+        pushDataLayer("internal_link_click", {
+          link_label: anchor.dataset.linkLabel || "",
+          href: anchor.dataset.linkHref || anchor.href
+        });
+      }
+    });
+  })();
+
+  (function attachThemeToggle() {
+    const themes = [
+      { id: "classic", label: "Classic" },
+      { id: "medium", label: "Medium" },
+      { id: "signal", label: "Signal Flash" }
+    ];
+    const root = document.documentElement;
+    const button = document.getElementById("theme-toggle");
+    const label = document.getElementById("theme-toggle-label");
+    const storageKey = "ai-hotlist-theme";
+    let toastTimer = null;
+
+    function showToast(message) {
+      let toast = document.getElementById("theme-toast");
+      if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "theme-toast";
+        toast.className = "theme-toast fixed bottom-24 left-1/2 z-[60] -translate-x-1/2 rounded-full px-4 py-2 text-xs font-semibold opacity-0 pointer-events-none transition-opacity duration-200";
+        document.body.appendChild(toast);
+      }
+
+      toast.textContent = message;
+      toast.classList.remove("opacity-0");
+      toast.classList.add("opacity-100");
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("opacity-100");
+        toast.classList.add("opacity-0");
+      }, 1200);
+    }
+
+    function applyTheme(themeId, options) {
+      const nextTheme = themes.find((theme) => theme.id === themeId) || themes[0];
+      root.dataset.theme = nextTheme.id;
+      if (label) {
+        label.textContent = nextTheme.label;
+      }
+      try {
+        localStorage.setItem(storageKey, nextTheme.id);
+      } catch (_err) {
+      }
+
+      if (!(options && options.silent)) {
+        showToast("已切换到 " + nextTheme.label + " 主题");
+        pushDataLayer("theme_toggle", {
+          issue_vol: "Vol. 50",
+          issue_date: "2026-11-28",
+          theme_id: nextTheme.id
+        });
+      }
+    }
+
+    let initialTheme = themes[0].id;
+    try {
+      const savedTheme = localStorage.getItem(storageKey);
+      if (themes.some((theme) => theme.id === savedTheme)) {
+        initialTheme = savedTheme;
+      }
+    } catch (_err) {
+    }
+    applyTheme(initialTheme, { silent: true });
+
+    if (!button) return;
+    button.addEventListener("click", () => {
+      const currentIndex = themes.findIndex((theme) => theme.id === root.dataset.theme);
+      const nextIndex = currentIndex >= 0 ? (currentIndex + 1) % themes.length : 0;
+      applyTheme(themes[nextIndex].id);
+      button.animate(
+        [
+          { transform: "scale(1) rotate(0deg)" },
+          { transform: "scale(1.04) rotate(-5deg)" },
+          { transform: "scale(1.02) rotate(4deg)" },
+          { transform: "scale(1) rotate(0deg)" }
+        ],
+        { duration: 280, easing: "ease-out" }
+      );
+    });
+  })();
+</script>
+</body>
+</html>
